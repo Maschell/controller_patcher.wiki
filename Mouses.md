@@ -21,6 +21,13 @@ In this mode the cursor disappears and the left/right mouse button will be mappe
 #Button mapping
 The button mapping is just for the aim mode.
 
+You can either complety overwrite the default configuration or just modifying parts of it.
+When you put the following as the **second **line in the config, the default values will be ignored.
+```
+[IgnoreDefault]
+```
+
+
 ###Stick
 In default in the mouse is emulation the RIGHT stick, but you can change it the left stick with the following line:
 ```
@@ -73,20 +80,39 @@ emulated stick = right stick
 ```
 #Examples
 Here some examples of full config files:
-
-Mouse emulating the right stick, left click is X and right click is Y:
+###Example 1
+Mouse emulating the right stick, left click is X and right click is Y (Overwriting the default):
 ```
 [Mouse]
+[IgnoreDefault]
 LEFT_CLICK=VPAD_BUTTON_X
 RIGHT_CLICK=VPAD_BUTTON_Y
 ```
-Mouse emulating the left stick, left click is A and right click is B:
+###Example 2
+Mouse emulating the left stick, left click is A and right click is B  (Overwriting the default):
 ```
 [Mouse]
+[IgnoreDefault]
 LEFT_CLICK=VPAD_BUTTON_A
 RIGHT_CLICK=VPAD_BUTTON_B
 EMULATED_STICK=VPAD_L_STICK
 ```
+###Example 3
+Mouse emulating the left stick, left click is disabled and right click is B  (Overwriting the default):
+```
+[Mouse]
+[IgnoreDefault]
+RIGHT_CLICK=VPAD_BUTTON_B
+EMULATED_STICK=VPAD_L_STICK
+```
+In this case nothing will happen when you click on the left button. Default configuration will be ignored.
+###Example 4
+Mouse emulating the right stick, left click is ZR (default) and right click is B  (Overwriting the default):
+```
+[Mouse]
+RIGHT_CLICK=VPAD_BUTTON_B
+```
+In this case you only need to add the config for the right click. The remainig buttons will be default configuration.
 
 #TODO:
 - Adding an option to adjust the sensitivity of the mouse.
