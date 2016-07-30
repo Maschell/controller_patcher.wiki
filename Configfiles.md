@@ -1,5 +1,5 @@
 #Overview and location of the files
-The config files are simple text document saves as an .ini. The name is not important, it can be everything as long its in the right folder. All files need to be put into the following path.</br>
+The config files are simple text document saved as an .ini. Each device gets an own file. The name is not important, it can be everything as long its in the right folder. All files need to be put into the following path.</br>
 ```
 sd:/wiiu/controller
 ```
